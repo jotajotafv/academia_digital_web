@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================
+       ACADEMIA DIGITAL - PÁGINA WEB ESTÁTICA
+       IMPORTANTE:
+       1. Cambia el número principal de WhatsApp en este archivo.
+       2. Busca en todo el código: CAMBIAR_NUMERO_WHATSAPP
+       3. Reemplázalo por tu número con código de país.
+          Ejemplo Bolivia: 59170000000
+       ========================================================= -->
+
+  <title>Academia Digital | Cursos digitales</title>
+  <meta name="description" content="Academia Digital: cursos digitales para aprender nuevas habilidades, emprender y crecer profesionalmente desde cualquier lugar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       ENCABEZADO / MENÚ
+       Aquí puedes cambiar el nombre de la marca o agregar enlaces.
+       ========================================================= -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+        <span>Academia <strong>Digital</strong></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         INICIO / HERO
+         Aquí puedes cambiar el título, texto, imagen y botón principal.
+         ========================================================= -->
+    <section id="inicio" class="hero section-padding">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="section-tag">Cursos digitales 100% online</span>
+          <h1>Aprende nuevas habilidades, emprende y crece profesionalmente desde cualquier lugar.</h1>
+          <p>En Academia Digital encontrarás cursos prácticos, accesibles y fáciles de seguir para avanzar a tu ritmo desde tu celular o computadora.</p>
+          <div class="hero-buttons">
+            <!-- CAMBIAR_NUMERO_WHATSAPP: Cambia el número dentro del enlace por tu WhatsApp real. -->
+            <a class="btn btn-primary" href="https://wa.me/+59175767341?text=Hola,%20quiero%20ver%20los%20cursos%20disponibles%20de%20Academia%20Digital." target="_blank"><i class="fa-brands fa-whatsapp"></i> Ver cursos disponibles</a>
+            <a class="btn btn-outline" href="#cursos">Explorar cursos</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <!-- Cambia esta imagen por una imagen propia si deseas. Puedes reemplazar el src por: imagenes/portada.jpg -->
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Cursos digitales online">
+          <div class="floating-card card-one"><i class="fa-solid fa-laptop-code"></i><span>Aprende online</span></div>
+          <div class="floating-card card-two"><i class="fa-solid fa-chart-line"></i><span>Impulsa tu futuro</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CURSOS
+         Aquí puedes añadir, quitar o editar categorías y cursos.
+         Para agregar una nueva categoría:
+         1. Copia un bloque completo desde INICIO CATEGORÍA hasta FIN CATEGORÍA.
+         2. Cambia el título de la categoría.
+         3. Cambia las tarjetas de cursos.
+         ========================================================= -->
+    <section id="cursos" class="courses section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Catálogo de cursos</span>
+          <h2>Cursos por categorías</h2>
+          <p>Elige la categoría que más te interese y escríbenos por WhatsApp para recibir más información.</p>
+        </div>
+        <!-- INICIO CATEGORÍA: Marketing Digital -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Marketing Digital -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-bullhorn"></i>
+            <h3>Marketing Digital</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Marketing Digital desde Cero">
+              <div class="course-body">
+                <span class="course-category">Marketing Digital</span>
+                <h4>Marketing Digital desde Cero</h4>
+                <p>Aprende estrategias básicas para promocionar productos, servicios o emprendimientos en internet.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Marketing%20Digital%20desde%20Cero.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=900&q=80" alt="Publicidad para Redes Sociales">
+              <div class="course-body">
+                <span class="course-category">Marketing Digital</span>
+                <h4>Publicidad para Redes Sociales</h4>
+                <p>Conoce cómo crear anuncios atractivos para llegar a más clientes y vender mejor por internet.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Publicidad%20para%20Redes%20Sociales.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Marketing Digital -->
+        <!-- INICIO CATEGORÍA: Diseño con Canva -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Diseño con Canva -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Diseño con Canva</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80" alt="Canva para Emprendedores">
+              <div class="course-body">
+                <span class="course-category">Diseño con Canva</span>
+                <h4>Canva para Emprendedores</h4>
+                <p>Aprende a crear publicaciones, historias, flyers y diseños profesionales para tu negocio.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Canva%20para%20Emprendedores.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Diseño con Canva -->
+        <!-- INICIO CATEGORÍA: Ventas por Internet -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Ventas por Internet -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <h3>Ventas por Internet</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="Ventas Online para Principiantes">
+              <div class="course-body">
+                <span class="course-category">Ventas por Internet</span>
+                <h4>Ventas Online para Principiantes</h4>
+                <p>Aprende a vender productos o servicios usando redes sociales, WhatsApp y herramientas digitales.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Ventas%20Online%20para%20Principiantes.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Ventas por Internet -->
+        <!-- INICIO CATEGORÍA: Emprendimiento -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Emprendimiento -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Emprendimiento</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80" alt="Emprende desde Cero">
+              <div class="course-body">
+                <span class="course-category">Emprendimiento</span>
+                <h4>Emprende desde Cero</h4>
+                <p>Organiza tu idea de negocio, define tu cliente ideal y empieza a construir tu proyecto paso a paso.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Emprende%20desde%20Cero.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Emprendimiento -->
+        <!-- INICIO CATEGORÍA: Inteligencia Artificial -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Inteligencia Artificial -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-robot"></i>
+            <h3>Inteligencia Artificial</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="IA para Emprendedores">
+              <div class="course-body">
+                <span class="course-category">Inteligencia Artificial</span>
+                <h4>IA para Emprendedores</h4>
+                <p>Aprende a usar herramientas de inteligencia artificial para crear contenido, ideas y estrategias.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20IA%20para%20Emprendedores.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Inteligencia Artificial -->
+        <!-- INICIO CATEGORÍA: Redes Sociales -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Redes Sociales -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-hashtag"></i>
+            <h3>Redes Sociales</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=900&q=80" alt="Gestión de Redes Sociales">
+              <div class="course-body">
+                <span class="course-category">Redes Sociales</span>
+                <h4>Gestión de Redes Sociales</h4>
+                <p>Aprende a planificar contenido, mejorar tu presencia digital y conectar con tu audiencia.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Gesti%C3%B3n%20de%20Redes%20Sociales.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Redes Sociales -->
+        <!-- INICIO CATEGORÍA: Finanzas Personales -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Finanzas Personales -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Finanzas Personales</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="Organiza tus Finanzas">
+              <div class="course-body">
+                <span class="course-category">Finanzas Personales</span>
+                <h4>Organiza tus Finanzas</h4>
+                <p>Aprende conceptos básicos para administrar mejor tu dinero, gastos, metas y presupuesto personal.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Organiza%20tus%20Finanzas.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Finanzas Personales -->
+        <!-- INICIO CATEGORÍA: Belleza y Cuidado Personal -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Belleza y Cuidado Personal -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-spa"></i>
+            <h3>Belleza y Cuidado Personal</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80" alt="Belleza para Emprender">
+              <div class="course-body">
+                <span class="course-category">Belleza y Cuidado Personal</span>
+                <h4>Belleza para Emprender</h4>
+                <p>Curso introductorio para aprender técnicas básicas y convertir tus habilidades en una oportunidad.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Belleza%20para%20Emprender.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Belleza y Cuidado Personal -->
+        <!-- INICIO CATEGORÍA: Manualidades -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Manualidades -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-scissors"></i>
+            <h3>Manualidades</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="Manualidades Creativas">
+              <div class="course-body">
+                <span class="course-category">Manualidades</span>
+                <h4>Manualidades Creativas</h4>
+                <p>Aprende ideas prácticas para crear productos hechos a mano y comenzar un pequeño emprendimiento.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Manualidades%20Creativas.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Manualidades -->
+        <!-- INICIO CATEGORÍA: Otros Cursos -->
+        <!-- Aquí puedes añadir, quitar o editar cursos de Otros Cursos -->
+        <div class="category-block">
+          <div class="category-title">
+            <i class="fa-solid fa-layer-group"></i>
+            <h3>Otros Cursos</h3>
+          </div>
+          <div class="course-grid">
+            <!-- INICIO TARJETA DE CURSO -->
+            <!-- Cambia la imagen en el atributo src -->
+            <!-- Cambia el título del curso -->
+            <!-- Cambia la descripción -->
+            <!-- Cambia el precio -->
+            <!-- Cambia el enlace de WhatsApp con tu número y el nombre del curso -->
+            <article class="course-card">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Curso Personalizado">
+              <div class="course-body">
+                <span class="course-category">Otros Cursos</span>
+                <h4>Curso Personalizado</h4>
+                <p>Aquí puedes agregar otros cursos digitales que quieras vender dentro de Academia Digital.</p>
+                <p class="price">Precio: Consultar</p>
+                <a href="https://wa.me/+59175767341?text=Hola%2C%20estoy%20interesado/a%20en%20el%20curso%20de%20Curso%20Personalizado.%20%C2%BFMe%20puede%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" class="btn-card">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir información
+                </a>
+              </div>
+            </article>
+            <!-- FIN TARJETA DE CURSO -->
+          </div>
+        </div>
+        <!-- FIN CATEGORÍA: Otros Cursos -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CÓMO FUNCIONA
+         Aquí puedes añadir, quitar o editar pasos.
+         ========================================================= -->
+    <section id="como-funciona" class="steps section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Proceso simple</span>
+          <h2>¿Cómo funciona?</h2>
+          <p>Comprar un curso en Academia Digital es fácil, rápido y seguro.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card"><span>01</span><h3>Elige el curso</h3><p>Revisa las categorías y selecciona el curso que más te interesa.</p></div>
+          <div class="step-card"><span>02</span><h3>Escríbenos por WhatsApp</h3><p>Pide información, precio y detalles del curso que quieres llevar.</p></div>
+          <div class="step-card"><span>03</span><h3>Realiza tu pago</h3><p>Te indicaremos los métodos de pago disponibles para completar tu inscripción.</p></div>
+          <div class="step-card"><span>04</span><h3>Recibe el acceso</h3><p>Te enviamos la información necesaria para comenzar tu aprendizaje.</p></div>
+          <div class="step-card"><span>05</span><h3>Aprende a tu ritmo</h3><p>Estudia desde cualquier lugar usando tu celular o computadora.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BENEFICIOS
+         Aquí puedes añadir, quitar o editar beneficios. No incluir la frase “certificados digitales”.
+         ========================================================= -->
+    <section id="beneficios" class="benefits section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Ventajas</span>
+          <h2>Beneficios de Academia Digital</h2>
+          <p>Una forma práctica y accesible de aprender nuevas habilidades.</p>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-card"><i class="fa-solid fa-globe"></i><h3>Cursos 100% digitales</h3><p>Accede a contenidos online pensados para aprender de forma práctica.</p></div>
+          <div class="benefit-card"><i class="fa-solid fa-clock"></i><h3>Aprende a tu ritmo</h3><p>Organiza tu tiempo y avanza de acuerdo con tus posibilidades.</p></div>
+          <div class="benefit-card"><i class="fa-solid fa-mobile-screen"></i><h3>Acceso desde celular o computadora</h3><p>Estudia desde el dispositivo que tengas disponible.</p></div>
+          <div class="benefit-card"><i class="fa-brands fa-whatsapp"></i><h3>Atención por WhatsApp</h3><p>Recibe información clara y directa antes de adquirir tu curso.</p></div>
+          <div class="benefit-card"><i class="fa-solid fa-rocket"></i><h3>Ideal para emprender y crecer</h3><p>Desarrolla habilidades útiles para tu vida personal y profesional.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SOBRE NOSOTROS
+         Aquí puedes cambiar la historia o presentación de la marca.
+         ========================================================= -->
+    <section id="sobre-nosotros" class="about section-padding">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="section-tag">Sobre nosotros</span>
+          <h2>Academia Digital</h2>
+          <p>Academia Digital es una plataforma de cursos digitales creada para ayudarte a aprender nuevas habilidades, emprender y crecer profesionalmente desde cualquier lugar. Nuestro objetivo es ofrecer cursos prácticos, accesibles y fáciles de seguir para que puedas avanzar a tu propio ritmo.</p>
+        </div>
+        <div class="about-card"><i class="fa-solid fa-user-graduate"></i><h3>Aprendizaje práctico</h3><p>Contenido pensado para personas que quieren aprender, emprender y mejorar sus oportunidades.</p></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACTO
+         Aquí puedes cambiar WhatsApp, Facebook, Instagram y correo.
+         ========================================================= -->
+    <section id="contacto" class="contact section-padding">
+      <div class="container contact-box">
+        <div>
+          <span class="section-tag">Contacto</span>
+          <h2>¿Quieres más información?</h2>
+          <p>Escríbenos y te ayudaremos a elegir el curso ideal para ti.</p>
+        </div>
+        <div class="contact-actions">
+          <!-- CAMBIAR_NUMERO_WHATSAPP: coloca aquí tu número real -->
+          <a class="btn btn-primary" href="https://wa.me/+59175767341?text=Hola,%20quiero%20información%20sobre%20los%20cursos%20de%20Academia%20Digital." target="_blank"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+          <!-- Cambia los enlaces # por tus enlaces reales -->
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:jotajotafv@gmail.com" aria-label="Correo"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Academia Digital. Todos los derechos reservados.</p>
+      <a href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <!-- CAMBIAR_NUMERO_WHATSAPP: coloca aquí tu número real -->
+  <a class="whatsapp-float" href="https://wa.me/+59175767341?text=Hola,%20quiero%20información%20sobre%20Academia%20Digital." target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="script.js"></script>
+</body>
+</html>

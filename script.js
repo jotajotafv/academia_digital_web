@@ -1,0 +1,6 @@
+// =========================================================
+// ACADEMIA DIGITAL - JAVASCRIPT PRINCIPAL
+// No usa localStorage, no usa base de datos.
+// Solo sirve para interacción visual de la página.
+// =========================================================
+const menuToggle=document.getElementById("menuToggle");const navLinks=document.getElementById("navLinks");if(menuToggle&&navLinks){menuToggle.addEventListener("click",()=>{navLinks.classList.toggle("show")})}document.querySelectorAll(".nav-links a").forEach(link=>{link.addEventListener("click",()=>{navLinks.classList.remove("show")})});const cards=document.querySelectorAll(".course-card,.step-card,.benefit-card,.about-card");const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible-card")}})},{threshold:.12});cards.forEach(card=>{card.classList.add("hidden-card");observer.observe(card)});const animationStyle=document.createElement("style");animationStyle.textContent=`.hidden-card{opacity:0;transform:translateY(24px)}.visible-card{opacity:1;transform:translateY(0);transition:opacity .7s ease,transform .7s ease}`;document.head.appendChild(animationStyle);
